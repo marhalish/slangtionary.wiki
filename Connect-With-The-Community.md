@@ -3,6 +3,7 @@
 **Contribute to Slangtionary development**
 
 Github – https://github.com/markhalen/slangtionary
+
 Utopian.io – https://utopian.io/project/markhalen/slangtionary/github/111069860/all
 
 **Communicate with us**
